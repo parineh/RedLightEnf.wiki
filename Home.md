@@ -5,9 +5,11 @@
 ## 1. System Overview:
 The "Emergency Lane Violation Detection System" implemented in the Niayesh Tunnel is a sophisticated monitoring solution designed to ensure the integrity of emergency lanes. This system comprises three high-definition cameras strategically positioned throughout the tunnel, a central processing computer, and advanced communication equipment to facilitate real-time data transmission and analysis.
 
+![Intersection view_Whole system](https://github.com/parineh/RedLightEnf/assets/88362316/7f1e0415-cf57-41f5-b91a-8c6de5ac1c48)
 
 
-![image](https://github.com/parineh/RedLightEnf/assets/88362316/60a535e2-4016-46f1-8764-89bc42accc23)
+
+
 
 ![Electrical](https://github.com/parineh/RedLightEnf/assets/88362316/f9d54f8c-9700-4ac1-99d8-96c4b7c3ec8e)
 
