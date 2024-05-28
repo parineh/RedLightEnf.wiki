@@ -6,12 +6,53 @@
 The "Emergency Lane Violation Detection System" implemented in the Niayesh Tunnel is a sophisticated monitoring solution designed to ensure the integrity of emergency lanes. This system comprises three high-definition cameras strategically positioned throughout the tunnel, a central processing computer, and advanced communication equipment to facilitate real-time data transmission and analysis.
 
 
-![Intersection view_Whole system](https://github.com/parineh/RedLightEnf/assets/88362316/fbe9cf06-b482-4a19-92fc-67815dd7219a)
+![Intersection view_Whole system](https://github.com/parineh/RedLightEnf/assets/88362316/ccd8265b-1253-40b1-bf97-ff86d38d3dcc)
+
+The system includes several components installed on a DA-type traffic pole (D), ensuring accurate detection and documentation of violations.
+
+## Components and Functionality:
+
+    ### Traffic Signal Head Status Reading:
+        Traffic Signal Head (H): The status of the traffic signal head is continuously monitored.
+        Auxiliary Electrical Circuit (I/O Board) (C): Located within Box (C), this board reads the status of the traffic signal head and relays this information to the processing unit.
+
+    ### Cameras and Power Supplies:
+        Mono Color Camera Chrome (ANPR Camera): This camera is used for Automatic Number Plate Recognition (ANPR) to capture the license plate of violating vehicles.
+        Color Camera: This camera records the offense, providing a visual record of the incident.
+        Infra-Red Projectors (E): These projectors ensure clear visibility of license plates under various lighting conditions.
+        Power Supplies (F-G): These provide the necessary power to the cameras and other electronic components.
+
+    ### Installation on Traffic Pole:
+        All cameras, projectors, and power supplies are securely mounted on a DA-type traffic pole (D).
+
+## Operation Process:
+
+    ### Monitoring Traffic Signal:
+        The status of the traffic signal head (H) is read by the I/O board located in Box (C). This board continuously monitors the traffic signal and sends the status information to the image processing software.
+
+    ### Violation Detection:
+        When the traffic signal head is red, the system is primed to detect any vehicle crossing the stop line.
+        If a car passes over the stop line while the signal is red, the image processing software installed on the PC inside Box (C) identifies the violation.
+
+    ### Capturing and Recording the Violation:
+        Upon detecting a violation, the system captures images of the offending vehicle using both the ANPR camera and the color camera.
+        The license plate number is extracted by the ANPR camera and stored in the data bank.
+        The color camera records a broader view of the offense, providing contextual evidence of the violation.
+
+## Data Storage and Retrieval:
+
+    Data Bank: All captured images and license plate numbers are securely stored in the data bank. This data can be retrieved for further processing, enforcement actions, or evidence in case of disputes.
+
+Conclusion:
+
+This Traffic Signal Violation Detection System provides a reliable and efficient method for monitoring and enforcing traffic signal compliance. By utilizing advanced image processing technology and robust hardware components, the system ensures accurate detection and documentation of traffic signal violations, thereby enhancing road safety and compliance.
+
+![Intersection view](https://github.com/parineh/RedLightEnf/assets/88362316/051647de-f0fe-463d-88b3-82cd0b8aa797)
 
 
 ![Electrical](https://github.com/parineh/RedLightEnf/assets/88362316/4efc8ee1-a734-4f8b-9b8c-c8bcde0ea176)
 
-![Electrical](https://github.com/parineh/RedLightEnf/assets/88362316/f9d54f8c-9700-4ac1-99d8-96c4b7c3ec8e)
+
 
 ### 1.1 Cameras:
 The cameras capture live video streams at a frame rate of 10 frames per second (fps), with the capability to adjust up to 75 fps or reduce as needed for optimal performance. These cameras monitor designated pathways, and the captured footage is transmitted via network cables to installed switches. Subsequently, the data is conveyed to the tunnel's traffic control room and the central computer of Mahya Company through optical fiber connections, ensuring high-speed and reliable data transfer.
