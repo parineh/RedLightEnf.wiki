@@ -89,7 +89,9 @@ I/O board has two main tasks:
 ![04-Flasher Camera Del=3](https://github.com/parineh/RedLightEnf/assets/88362316/d4089512-927d-46c2-9aa9-3282e2bebe46)
 ![05-Flasher Camera Del=4](https://github.com/parineh/RedLightEnf/assets/88362316/442cc219-40e4-435c-a0cd-c92bee922f29)
 ![06-Flasher Camera Del=5](https://github.com/parineh/RedLightEnf/assets/88362316/49d4fe37-c212-4053-9054-67e5699bd1ec)
+![07-Flasher Camera Del=6](https://github.com/parineh/RedLightEnf/assets/88362316/e74b0d71-5362-45cc-a93a-665711d80a69)
 ![06-Flasher Camera Del=5_with paper](https://github.com/parineh/RedLightEnf/assets/88362316/22d3ca1b-5fb0-49db-86a9-70852f533701)
+![08-Flasher Camera Del=7](https://github.com/parineh/RedLightEnf/assets/88362316/2153799e-958a-4ac2-996e-2c19f3f2395f)
 
 
 
