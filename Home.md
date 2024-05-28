@@ -57,13 +57,6 @@ This Traffic Signal Violation Detection System provides a reliable and efficient
 ### 1.1 Cameras:
 The cameras capture live video streams at a frame rate of 10 frames per second (fps), with the capability to adjust up to 75 fps or reduce as needed for optimal performance. These cameras monitor designated pathways, and the captured footage is transmitted via network cables to installed switches. Subsequently, the data is conveyed to the tunnel's traffic control room and the central computer of Mahya Company through optical fiber connections, ensuring high-speed and reliable data transfer.
 
-![image](https://github.com/parineh/RedLightEnf/assets/88362316/bdca8d79-2987-4972-8843-3495216677e9)
-
-(© to Basler company)
-
-![image](https://github.com/parineh/RedLightEnf/assets/88362316/3967d612-b595-4803-a3d8-933d137eb27b)
-
-(© to Basler company)
 
 ### 1.2 Computer:
 The video streams sent to the PC are processed by an industrial-grade computer equipped with Mahya ITS's "Redlight Enforcement System". This software employs advanced license plate recognition (LPR) technology rather than motion detection algorithms. It continuously monitors the region defined in the software and, upon detecting a vehicle's encroachment into predefined zones within the graphical interface, captures the vehicle's image and extracts the license plate number. This ensures precise identification and documentation of violations.
@@ -75,13 +68,20 @@ The hardware infrastructure of the system is composed of several key components,
 The cameras utilized are of the acA780-75gm model, renowned for their high resolution and reliability. Detailed specifications of these cameras are provided separately.
 
 
+![image](https://github.com/parineh/RedLightEnf/assets/88362316/bdca8d79-2987-4972-8843-3495216677e9)
+
+(© to Basler company)
+
+![image](https://github.com/parineh/RedLightEnf/assets/88362316/3967d612-b595-4803-a3d8-933d137eb27b)
+
+(© to Basler company)
 
 
 ### 2.2 Lenses:
 The system employs Varifocal lenses with a variable focal length ranging from 12mm to 36mm, manufactured by Azure, a leading company specializing in megapixel lens production. These lenses offer superior image clarity and adaptability to various monitoring scenarios.
 
-### 2.3 Housing:
-The camera housings are equipped with infrared (IR) projectors, which supply the necessary invisible light for IR cameras to effectively capture vehicle license plates even in low-light conditions.
+### 2.3 Infra-Red Projectors:
+The infrared (IR) projectors supply the necessary invisible light for IR cameras to effectively capture vehicle license plates even in low-light conditions. 
 
 ### 2.4 Computer:
 The central processing unit is an industrial computer featuring a multi-core Intel Core i5 processor, 4GB of RAM, and appropriate graphics and network interface cards. This robust configuration ensures efficient image processing. After processing, the extracted data and images are transmitted to the relevant authorities for further action.
