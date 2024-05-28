@@ -57,8 +57,13 @@ This Traffic Signal Violation Detection System provides a reliable and efficient
 ### 1.1 Cameras:
 The cameras capture live video streams at a frame rate of 10 frames per second (fps), with the capability to adjust up to 75 fps or reduce as needed for optimal performance. These cameras monitor designated pathways, and the captured footage is transmitted via network cables to installed switches. Subsequently, the data is conveyed to the tunnel's traffic control room and the central computer of Mahya Company through optical fiber connections, ensuring high-speed and reliable data transfer.
 
+![image](https://github.com/parineh/RedLightEnf/assets/88362316/bdca8d79-2987-4972-8843-3495216677e9)
+(© to Basler company)
+![image](https://github.com/parineh/RedLightEnf/assets/88362316/3967d612-b595-4803-a3d8-933d137eb27b)
+(© to Basler company)
+
 ### 1.2 Computer:
-The video streams sent to the tunnel’s control room are processed by an industrial-grade computer equipped with Mahya ITS's "Emergency Lane Monitoring Software." This software employs advanced license plate recognition (LPR) technology rather than motion detection algorithms. It continuously monitors the emergency lane and, upon detecting a vehicle encroachment into predefined zones within the graphical interface, captures the vehicle's image and extracts the license plate number. This ensures precise identification and documentation of violations.
+The video streams sent to the PC are processed by an industrial-grade computer equipped with Mahya ITS's "Redlight Enforcement System". This software employs advanced license plate recognition (LPR) technology rather than motion detection algorithms. It continuously monitors the region defined in the software and, upon detecting a vehicle's encroachment into predefined zones within the graphical interface, captures the vehicle's image and extracts the license plate number. This ensures precise identification and documentation of violations.
 
 ## 2. System Hardware:
 The hardware infrastructure of the system is composed of several key components, including cameras, lenses, a central computer, and communication devices:
