@@ -58,8 +58,11 @@ This Traffic Signal Violation Detection System provides a reliable and efficient
 The cameras capture live video streams at a frame rate of 10 frames per second (fps), with the capability to adjust up to 75 fps or reduce as needed for optimal performance. These cameras monitor designated pathways, and the captured footage is transmitted via network cables to installed switches. Subsequently, the data is conveyed to the tunnel's traffic control room and the central computer of Mahya Company through optical fiber connections, ensuring high-speed and reliable data transfer.
 
 ![image](https://github.com/parineh/RedLightEnf/assets/88362316/bdca8d79-2987-4972-8843-3495216677e9)
+
 (© to Basler company)
+
 ![image](https://github.com/parineh/RedLightEnf/assets/88362316/3967d612-b595-4803-a3d8-933d137eb27b)
+
 (© to Basler company)
 
 ### 1.2 Computer:
