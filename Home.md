@@ -12,36 +12,35 @@ The system includes several components installed on a DA-type traffic pole (D), 
 
 ## Components and Functionality:
 
-    ### Traffic Signal Head Status Reading:
-        Traffic Signal Head (H): The status of the traffic signal head is continuously monitored.
-        Auxiliary Electrical Circuit (I/O Board) (C): Located within Box (C), this board reads the status of the traffic signal head and relays this information to the processing unit.
+### Traffic Signal Head Status Reading:
+Traffic Signal Head (H): The status of the traffic signal head is continuously monitored.
+Auxiliary Electrical Circuit (I/O Board) (C): Located within Box (C), this board reads the status of the traffic signal head and relays this information to the processing unit.
 
-    ### Cameras and Power Supplies:
-        Mono Color Camera Chrome (ANPR Camera): This camera is used for Automatic Number Plate Recognition (ANPR) to capture the license plate of violating vehicles.
-        Color Camera: This camera records the offense, providing a visual record of the incident.
-        Infra-Red Projectors (E): These projectors ensure clear visibility of license plates under various lighting conditions.
-        Power Supplies (F-G): These provide the necessary power to the cameras and other electronic components.
+### Cameras and Power Supplies:
+Mono Color Camera Chrome (ANPR Camera): This camera is used for Automatic Number Plate Recognition (ANPR) to capture the license plate of violating vehicles.
+Color Camera: This camera records the offense, providing a visual record of the incident.
+Infra-Red Projectors (E): These projectors ensure clear visibility of license plates under various lighting conditions.
+Power Supplies (F-G): These provide the necessary power to the cameras and other electronic components.
 
-    ### Installation on Traffic Pole:
-        All cameras, projectors, and power supplies are securely mounted on a DA-type traffic pole (D).
+### Installation on Traffic Pole:
+All cameras, projectors, and power supplies are securely mounted on a DA-type traffic pole (D).
 
 ## Operation Process:
 
-    ### Monitoring Traffic Signal:
-        The status of the traffic signal head (H) is read by the I/O board located in Box (C). This board continuously monitors the traffic signal and sends the status information to the image processing software.
+### Monitoring Traffic Signal:
+The status of the traffic signal head (H) is read by the I/O board located in Box (C). This board continuously monitors the traffic signal and sends the status information to the image processing software.
 
-    ### Violation Detection:
-        When the traffic signal head is red, the system is primed to detect any vehicle crossing the stop line.
-        If a car passes over the stop line while the signal is red, the image processing software installed on the PC inside Box (C) identifies the violation.
+### Violation Detection:
+When the traffic signal head is red, the system is primed to detect any vehicle crossing the stop line. If a car passes over the stop line while the signal is red, the image processing software installed on the PC inside Box (C) identifies the violation.
 
-    ### Capturing and Recording the Violation:
-        Upon detecting a violation, the system captures images of the offending vehicle using both the ANPR camera and the color camera.
-        The license plate number is extracted by the ANPR camera and stored in the data bank.
-        The color camera records a broader view of the offense, providing contextual evidence of the violation.
+### Capturing and Recording the Violation:
+Upon detecting a violation, the system captures images of the offending vehicle using both the ANPR camera and the color camera.
+The license plate number is extracted by the ANPR camera and stored in the data bank.
+The color camera records a broader view of the offense, providing contextual evidence of the violation.
 
 ## Data Storage and Retrieval:
 
-    Data Bank: All captured images and license plate numbers are securely stored in the data bank. This data can be retrieved for further processing, enforcement actions, or evidence in case of disputes.
+Data Bank: All captured images and license plate numbers are securely stored in the data bank. This data can be retrieved for further processing, enforcement actions, or evidence in case of disputes.
 
 Conclusion:
 
