@@ -46,7 +46,8 @@ Conclusion:
 
 This Traffic Signal Violation Detection System provides a reliable and efficient method for monitoring and enforcing traffic signal compliance. By utilizing advanced image processing technology and robust hardware components, the system ensures accurate detection and documentation of traffic signal violations, thereby enhancing road safety and compliance.
 
-![Intersection view](https://github.com/parineh/RedLightEnf/assets/88362316/051647de-f0fe-463d-88b3-82cd0b8aa797)
+
+![Intersection view](https://github.com/parineh/RedLightEnf/assets/88362316/227b2c5b-8751-45b3-9c14-491cc0c94b36)
 
 
 ![Electrical](https://github.com/parineh/RedLightEnf/assets/88362316/4efc8ee1-a734-4f8b-9b8c-c8bcde0ea176)
@@ -72,13 +73,26 @@ The cameras utilized are of the acA780-75gm model, renowned for their high resol
 The system employs Varifocal lenses with a variable focal length ranging from 12mm to 36mm, manufactured by Azure, a leading company specializing in megapixel lens production. These lenses offer superior image clarity and adaptability to various monitoring scenarios.
 
 ### 2.3 Housing:
-The camera housings are equipped with infrared (IR) projectors, which supply the necessary invisible light for the IR cameras to effectively capture vehicle license plates even in low-light conditions.
+The camera housings are equipped with infrared (IR) projectors, which supply the necessary invisible light for IR cameras to effectively capture vehicle license plates even in low-light conditions.
 
 ### 2.4 Computer:
 The central processing unit is an industrial computer featuring a multi-core Intel Core i5 processor, 4GB of RAM, and appropriate graphics and network interface cards. This robust configuration ensures efficient image processing. After processing, the extracted data and images are transmitted to the relevant authorities for further action.
 
 ### 2.5 Communication Equipment:
-To ensure seamless connectivity, CAT6 network cables are employed to link the cameras to the switches. From the switches to the tunnel control center, optical fiber cables are used to guarantee high-speed data transfer. Finally, from the control center switch to the central computer, appropriate CAT6 network cables are utilized to maintain consistent and reliable communication.
+To ensure seamless connectivity, CAT6 network cables are employed to link the cameras to the switches. From the central switch to the central computer, appropriate CAT6 network cables are utilized to maintain consistent and reliable communication. Through this link, the PC receives seamless video frames from the camera and can control the camera using the API integrated to the software.
+
+### 2.6 I/O Board:
+I/O board has two main tasks:
+1) To read the traffic signal head status and convert it to serial data and USB to be read by the computer, so that the cars are captured only when the light red.
+2) When the software detects a car, the PC sends a request to activate the strobe light. The I/O board immediately triggers the strobe light. The suitable time gap is obtained in a trial/error, by writing a code specifically designed for it, as shown in the images below:
+
+![04-Flasher Camera Del=3](https://github.com/parineh/RedLightEnf/assets/88362316/d4089512-927d-46c2-9aa9-3282e2bebe46)
+![05-Flasher Camera Del=4](https://github.com/parineh/RedLightEnf/assets/88362316/442cc219-40e4-435c-a0cd-c92bee922f29)
+![06-Flasher Camera Del=5](https://github.com/parineh/RedLightEnf/assets/88362316/49d4fe37-c212-4053-9054-67e5699bd1ec)
+![06-Flasher Camera Del=5_with paper](https://github.com/parineh/RedLightEnf/assets/88362316/22d3ca1b-5fb0-49db-86a9-70852f533701)
+
+
+
 
 ## 3. Software Features:
 The system incorporates sophisticated license plate recognition software, developed by local experts. This software continuously monitors the video feeds from the cameras, immediately detects any violations, extracts the license plate numbers, annotates them on the corresponding images, and securely stores each image. The system then transmits these annotated images to the relevant authorities, ensuring timely and accurate reporting of infractions.
