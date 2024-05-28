@@ -5,6 +5,12 @@
 ## 1. System Overview:
 The "Emergency Lane Violation Detection System" implemented in the Niayesh Tunnel is a sophisticated monitoring solution designed to ensure the integrity of emergency lanes. This system comprises three high-definition cameras strategically positioned throughout the tunnel, a central processing computer, and advanced communication equipment to facilitate real-time data transmission and analysis.
 
+
+
+![image](https://github.com/parineh/RedLightEnf/assets/88362316/60a535e2-4016-46f1-8764-89bc42accc23)
+
+![Electrical](https://github.com/parineh/RedLightEnf/assets/88362316/f9d54f8c-9700-4ac1-99d8-96c4b7c3ec8e)
+
 ### 1.1 Cameras:
 The cameras capture live video streams at a frame rate of 10 frames per second (fps), with the capability to adjust up to 75 fps or reduce as needed for optimal performance. These cameras monitor designated pathways, and the captured footage is transmitted via network cables to installed switches. Subsequently, the data is conveyed to the tunnel's traffic control room and the central computer of Mahya Company through optical fiber connections, ensuring high-speed and reliable data transfer.
 
@@ -15,7 +21,10 @@ The video streams sent to the tunnel’s control room are processed by an indust
 The hardware infrastructure of the system is composed of several key components, including cameras, lenses, a central computer, and communication devices:
 
 ### 2.1 Cameras:
-The cameras utilized are of the acA780-75gm model, renowned for their high resolution and reliability. Detailed specifications of these cameras are provided separately to ensure comprehensive understanding.
+The cameras utilized are of the acA780-75gm model, renowned for their high resolution and reliability. Detailed specifications of these cameras are provided separately.
+
+
+
 
 ### 2.2 Lenses:
 The system employs Varifocal lenses with a variable focal length ranging from 12mm to 36mm, manufactured by Azure, a leading company specializing in megapixel lens production. These lenses offer superior image clarity and adaptability to various monitoring scenarios.
