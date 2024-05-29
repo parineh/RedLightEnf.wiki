@@ -96,6 +96,11 @@ The central processing unit is an industrial computer featuring a multi-core Int
 ### 2.5 Communication Equipment:
 To ensure seamless connectivity, CAT6 network cables are employed to link the cameras to the switches. From the central switch to the central computer, appropriate CAT6 network cables are utilized to maintain consistent and reliable communication. Through this link, the PC receives seamless video frames from the camera and can control the camera using the API integrated to the software.
 
+![image](https://github.com/parineh/RedLightEnf/assets/88362316/05524544-70af-481d-8d96-c21f16edcfa6)
+
+(© to Etherone company)
+
+
 ### 2.6 I/O Board:
 I/O board has two main tasks:
 1) To read the traffic signal head status and convert it to serial data and USB to be read by the computer, so that the cars are captured only when the light red.
