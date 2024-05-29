@@ -1,4 +1,4 @@
-# Redlight Violation Detection 
+# Redlight Enforcement System
 
 ## Technical Specifications of the System:
 
