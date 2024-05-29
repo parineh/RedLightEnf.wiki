@@ -124,13 +124,49 @@ I/O board has two main tasks:
 The system incorporates sophisticated license plate recognition software, developed by local experts. This software continuously monitors the video feeds from the cameras, immediately detects any violations, extracts the license plate numbers, annotates them on the corresponding images, and securely stores each image. The system then transmits these annotated images to the relevant authorities, ensuring timely and accurate reporting of infractions.
 
 ## 4. Software Configuration:
-The preparation and configuration of the software for emergency lane control involve several critical steps:
+The preparation and configuration of the software for emergency lane control involves several critical steps:
 - Integrating the cameras with the software.
 - Defining necessary parameters for the cameras, such as frame rate settings.
 - Graphically delineating the emergency lane areas within the software interface.
 - Configuring additional parameters such as image storage locations, image retention periods, and other relevant settings.
 
 ## 5. Sample Images of Violating Vehicles:
-Sample images of vehicles that have violated the emergency lane rules will be provided to illustrate the system’s capability in capturing and documenting such incidents effectively.
+Sample images of vehicles that have passed the redlight will be provided to illustrate the system’s capability in capturing and documenting such incidents effectively. This approach ensures strict enforcement of redlight offense, thereby enhancing overall traffic safety and compliance.
 
-This comprehensive and technologically advanced system ensures the strict enforcement of emergency lane regulations, thereby enhancing overall tunnel safety and compliance.
+Here, the images of completed and installed redlight enforcement system on some of the sites are presented:
+
+## Site 1:
+![IMG_0647](https://github.com/parineh/RedLightEnf/assets/88362316/32341ebc-45cc-42d0-ab01-5536d86eb7b5)
+![IMG_0648](https://github.com/parineh/RedLightEnf/assets/88362316/40a677c8-aa06-4a63-8d32-7f114b080486)
+![IMG_0649](https://github.com/parineh/RedLightEnf/assets/88362316/c23ca64b-7661-410e-a36c-c35d6bec5273)
+![IMG_0650](https://github.com/parineh/RedLightEnf/assets/88362316/800401cc-e3eb-4160-9284-0368436afe56)
+![PAKNEJAD-SARV-1](https://github.com/parineh/RedLightEnf/assets/88362316/f35af4a9-d093-427e-9765-f5ced78ffb7a)
+![PAKNEJAD-SARV-OV](https://github.com/parineh/RedLightEnf/assets/88362316/231a2f57-dbb2-4af9-833c-6022b44a0bb5)
+
+
+## Site 2:
+![IMG_0627](https://github.com/parineh/RedLightEnf/assets/88362316/589a66f1-c02f-49e0-9a13-4fbed4a55689)
+![IMG_0628](https://github.com/parineh/RedLightEnf/assets/88362316/c71871c0-1f9f-40ae-ab83-62696fab4cdf)
+![IMG_0629](https://github.com/parineh/RedLightEnf/assets/88362316/0c3fd0aa-e8ae-4160-95b4-fd4273c4ab2f)
+![IMG_0631](https://github.com/parineh/RedLightEnf/assets/88362316/848435f1-d1f6-4c23-921a-22aeac6ba993)
+![m-sadeghie_OV](https://github.com/parineh/RedLightEnf/assets/88362316/a80bcae1-591d-4278-88c9-f637092c5337)
+
+
+## Site 3:
+![IMG_0662](https://github.com/parineh/RedLightEnf/assets/88362316/51a7c13b-dea0-4a6c-83f9-3d46622c55c9)
+![IMG_0664](https://github.com/parineh/RedLightEnf/assets/88362316/84da3b4e-ffe8-4ce0-a595-257c90b74b41)
+![IMG_0665](https://github.com/parineh/RedLightEnf/assets/88362316/33c2ca95-721f-441f-a03a-2d49fc97b33a)
+![IMG_0661](https://github.com/parineh/RedLightEnf/assets/88362316/1577db78-67e7-47cd-b6b3-197059d172ba)
+
+## Site 4:
+![IMG_0645](https://github.com/parineh/RedLightEnf/assets/88362316/4f8b111e-0548-4e95-a765-fe71dcb27183)
+![ashrafi-marzadaran_OV](https://github.com/parineh/RedLightEnf/assets/88362316/c7e364b9-03e6-4ced-af6b-0c6ee8449691)
+![IMG_0640](https://github.com/parineh/RedLightEnf/assets/88362316/d43c5061-4c3b-4c57-b93c-742068a43395)
+![IMG_0641](https://github.com/parineh/RedLightEnf/assets/88362316/b89cbde4-9088-44ed-96f6-0e7d72e42a13)
+![IMG_0642](https://github.com/parineh/RedLightEnf/assets/88362316/10a1cd49-9d36-4d7f-9280-1e6d75a7632f)
+
+
+
+
+
+
