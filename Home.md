@@ -68,7 +68,8 @@ The hardware infrastructure of the system is composed of several key components,
 The cameras utilized are of the acA780-75gm model, renowned for their high resolution and reliability. Detailed specifications of these cameras are provided separately.
 
 
-![image](https://github.com/parineh/RedLightEnf/assets/88362316/bdca8d79-2987-4972-8843-3495216677e9)
+
+![334027881-a538f504-c11d-4122-84fb-d2df4766d576](https://github.com/parineh/RedLightEnf/assets/88362316/90b543d4-4ab7-4969-9cfb-86d29c9b7cf0)
 
 (© to Basler company)
 
