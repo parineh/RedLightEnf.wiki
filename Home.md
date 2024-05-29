@@ -126,10 +126,10 @@ I/O board has two main tasks:
 The system incorporates sophisticated license plate recognition software, developed by local experts. This software continuously monitors the video feeds from the cameras, immediately detects any violations, extracts the license plate numbers, annotates them on the corresponding images, and securely stores each image. The system then transmits these annotated images to the relevant authorities, ensuring timely and accurate reporting of infractions.
 
 ## 4. Software Configuration:
-The preparation and configuration of the software for emergency lane control involves several critical steps:
+The preparation and configuration of the software for redlight running offense involves several critical steps:
 - Integrating the cameras with the software.
-- Defining necessary parameters for the cameras, such as frame rate settings.
-- Graphically delineating the emergency lane areas within the software interface.
+- Defining the necessary parameters for the cameras, such as frame rate settings.
+- Graphically defining the stop line areas within the software interface.
 - Configuring additional parameters such as image storage locations, image retention periods, and other relevant settings.
 
 ## 5. Sample Images of Violating Vehicles:
