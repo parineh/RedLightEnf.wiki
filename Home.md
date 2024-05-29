@@ -42,11 +42,6 @@ The color camera records a broader view of the offense, providing contextual evi
 
 Data Bank: All captured images and license plate numbers are securely stored in the data bank. This data can be retrieved for further processing, enforcement actions, or evidence in case of disputes.
 
-Conclusion:
-
-This Traffic Signal Violation Detection System provides a reliable and efficient method for monitoring and enforcing traffic signal compliance. By utilizing advanced image processing technology and robust hardware components, the system ensures accurate detection and documentation of traffic signal violations, thereby enhancing road safety and compliance.
-
-
 ![Intersection view](https://github.com/parineh/RedLightEnf/assets/88362316/227b2c5b-8751-45b3-9c14-491cc0c94b36)
 
 
@@ -79,10 +74,21 @@ The cameras utilized are of the acA780-75gm model, renowned for their high resol
 
 
 ### 2.2 Lenses:
-The system employs Varifocal lenses with a variable focal length ranging from 12mm to 36mm, manufactured by Azure, a leading company specializing in megapixel lens production. These lenses offer superior image clarity and adaptability to various monitoring scenarios.
+During the R&D phase, we provided a document about the important concepts in selecting the lenses for traffic applications. Also, we produced another document on how to select the most appropriate lense based on the parameters like the distance from the subject, the type of the sensor of the camera, and the width required to cover. Aiming to buy the lenses just once for various intersections, we selected varifocal lenses with a variable focal length ranging from 12mm to 36mm, manufactured by Azure and Computar, leading companies specializing in megapixel lens production. These lenses offer superior image clarity and adaptability to various monitoring scenarios.
+
+![image](https://github.com/parineh/RedLightEnf/assets/88362316/e81684c4-0bbe-4674-8b82-7d39a29a9db5)
+
+![image](https://github.com/parineh/RedLightEnf/assets/88362316/eafa5cbd-1e19-49de-8712-cf16ccce7a11)
+
+![image](https://github.com/parineh/RedLightEnf/assets/88362316/58909760-d22e-4ff4-853c-2910ed47227b)
+
 
 ### 2.3 Infra-Red Projectors:
 The infrared (IR) projectors supply the necessary invisible light for IR cameras to effectively capture vehicle license plates even in low-light conditions. 
+
+![image](https://github.com/parineh/RedLightEnf/assets/88362316/32ab2b16-fbbf-4798-8fe2-cee84e4f8a62)
+
+(© to Raytec company)
 
 ### 2.4 Computer:
 The central processing unit is an industrial computer featuring a multi-core Intel Core i5 processor, 4GB of RAM, and appropriate graphics and network interface cards. This robust configuration ensures efficient image processing. After processing, the extracted data and images are transmitted to the relevant authorities for further action.
