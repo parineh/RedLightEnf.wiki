@@ -98,7 +98,7 @@ To ensure seamless connectivity, CAT6 network cables are employed to link the ca
 
 ![image](https://github.com/parineh/RedLightEnf/assets/88362316/05524544-70af-481d-8d96-c21f16edcfa6)
 
-(© to Etherone company)
+(© to EtherWan company)
 
 
 ### 2.6 I/O Board:
