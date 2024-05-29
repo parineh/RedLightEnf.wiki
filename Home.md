@@ -14,6 +14,8 @@ The wiring diagram of the intersection is prepared for the in-field implementati
 
 ![image](https://github.com/parineh/RedLightEnf/assets/88362316/94b2f826-c5e5-4e4f-bc83-1e829dd1c463)
 
+The distance between each traffic pole to the stopline is presented here:
+
 ![Intersection view](https://github.com/parineh/RedLightEnf/assets/88362316/227b2c5b-8751-45b3-9c14-491cc0c94b36)
 
 The system includes several components installed on a DA-type traffic pole (D), ensuring accurate detection and documentation of violations.
