@@ -8,15 +8,6 @@ The "Redlight Violation Detection and Enforcement" implemented at more than 30 i
 
 ![Intersection view_Whole system](https://github.com/parineh/RedLightEnf/assets/88362316/ccd8265b-1253-40b1-bf97-ff86d38d3dcc)
 
-![Electrical](https://github.com/parineh/RedLightEnf/assets/88362316/4efc8ee1-a734-4f8b-9b8c-c8bcde0ea176)
-
-The wiring diagram of the intersection is prepared for the in-field implementation
-
-![image](https://github.com/parineh/RedLightEnf/assets/88362316/94b2f826-c5e5-4e4f-bc83-1e829dd1c463)
-
-The distance between each traffic pole to the stopline is presented here:
-
-![Intersection view](https://github.com/parineh/RedLightEnf/assets/88362316/227b2c5b-8751-45b3-9c14-491cc0c94b36)
 
 The system includes several components installed on a DA-type traffic pole (D), ensuring accurate detection and documentation of violations.
 
@@ -34,6 +25,18 @@ Power Supplies (F-G): These provide the necessary power to the cameras and other
 
 ### Installation on Traffic Pole:
 All cameras, projectors, and power supplies are securely mounted on a DA-type traffic pole (D).
+
+![Electrical](https://github.com/parineh/RedLightEnf/assets/88362316/4efc8ee1-a734-4f8b-9b8c-c8bcde0ea176)
+
+The wiring diagram of the intersection is prepared for the in-field implementation
+
+![image](https://github.com/parineh/RedLightEnf/assets/88362316/94b2f826-c5e5-4e4f-bc83-1e829dd1c463)
+
+The distance between each traffic pole to the stopline is presented here:
+
+![Intersection view](https://github.com/parineh/RedLightEnf/assets/88362316/227b2c5b-8751-45b3-9c14-491cc0c94b36)
+
+
 
 ## Operation Process:
 
